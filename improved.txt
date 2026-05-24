@@ -1,0 +1,32 @@
+PS D:\leo\work\powermybiz\Collections-CRM\backend> node scripts/remove-old-did.js 917969288565
+DB: localhost:5432/collections_crm
+Numbers to remove: 917969288565
+Mode: LIVE
+
+[Demo Bank] Removing 1 DID: 917969288565
+
+  count: 1 -> 0
+Error: syntax error at or near "::"
+    at D:\leo\work\powermybiz\Collections-CRM\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async main (D:\leo\work\powermybiz\Collections-CRM\backend\scripts\remove-old-did.js:62:7)
+{
+  length: 91,
+  severity: 'ERROR',
+  code: '42601',
+  detail: undefined,
+  hint: undefined,
+  position: '78',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'scan.l',
+  line: '1240',
+  routine: 'scanner_yyerror'
+}
+PS D:\leo\work\powermybiz\Collections-CRM\backend>

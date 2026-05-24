@@ -1,0 +1,25 @@
+{
+  "name": "mouse-buddy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "clipboardy": "^4.0.0",
+    "keysender": "^2.4.0",
+    "node-notifier": "^10.0.1",
+    "open": "^10.1.0",
+    "selection-hook": "^2.0.1",
+    "systray2": "^2.1.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/node-notifier": "^8.0.5",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
